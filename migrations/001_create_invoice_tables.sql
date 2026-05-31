@@ -1,0 +1,7 @@
+CREATE TABLE invoices (
+  id TEXT PRIMARY KEY,
+  owner_id TEXT NOT NULL,
+  total_cents INTEGER NOT NULL,
+  status TEXT NOT NULL,
+  created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+);

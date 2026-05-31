@@ -1,0 +1,12 @@
+[project]
+name = "wise-review-risk-fixture"
+version = "0.1.0"
+description = "Synthetic high-risk PR fixture for Wise Review."
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi==0.115.6",
+  "pydantic==2.10.4",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
