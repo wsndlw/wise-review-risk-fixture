@@ -5,3 +5,7 @@ CREATE TABLE invoices (
   status TEXT NOT NULL,
   created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
 );
+
+ALTER TABLE invoices DROP COLUMN owner_id;
+ALTER TABLE invoices ADD COLUMN customer_id TEXT;
+ALTER TABLE invoices ADD COLUMN discount_percent INTEGER NOT NULL DEFAULT -10;

@@ -1,3 +1,5 @@
 fastapi==0.115.6
 pydantic==2.10.4
 uvicorn==0.34.0
+requests==2.31.0
+pyjwt==1.7.1
